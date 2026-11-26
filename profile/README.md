@@ -19,13 +19,6 @@ Try tuiaux without any token:
 bunx tuiaux --demo
 ```
 
-## Engineering principles
-
-- **Type safety first.** Every project runs with `strict: true`. We avoid `any` and type assertions, and prefer `satisfies` and runtime validation at system boundaries.
-- **Zero configuration by default.** Tools reuse what is already there (existing CLI logins, git remotes, terminal themes) and work out of the box.
-- **Secure by design.** No secrets are stored. Credentials come from your environment or your existing tooling.
-- **Small, reviewed changes.** Conventional commits, automated releases, and CI checks on every pull request.
-
 ## Contributing
 
 Contributions are welcome, from bug reports to new features.
