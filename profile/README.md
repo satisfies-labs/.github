@@ -12,6 +12,8 @@ We focus on tools that need no setup, respect your existing environment, and sta
 | Project | Description | Status |
 | --- | --- | --- |
 | [**tuiaux**](https://github.com/satisfies-labs/tuiaux) | Monitor GitHub Actions and GitLab CI pipelines (self-hosted included) from a keyboard-driven terminal UI, built with [OpenTUI](https://github.com/anomalyco/opentui). | Active development |
+| [**tuiaux-themes**](https://github.com/satisfies-labs/tuiaux-themes) | Color themes for tuiaux, ours and the community's, one TOML file each. Every theme ships inside tuiaux. | Open to contributions |
+| [**tuiaux-docs**](https://github.com/satisfies-labs/tuiaux-docs) | The tuiaux documentation website: guides, configuration reference and a live theme gallery. Read it at [satisfies-labs.github.io/tuiaux-docs](https://satisfies-labs.github.io/tuiaux-docs/). | Live |
 
 Try tuiaux without any token:
 
