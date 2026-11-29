@@ -14,8 +14,13 @@ We focus on tools that need no setup, respect your existing environment, and sta
 | [**tuiaux**](https://github.com/satisfies-labs/tuiaux) | Monitor GitHub Actions and GitLab CI pipelines on github.com and gitlab.com from a keyboard-driven terminal UI, built with [OpenTUI](https://github.com/anomalyco/opentui). | Active development |
 | [**tuiaux-themes**](https://github.com/satisfies-labs/tuiaux-themes) | Color themes for tuiaux, ours and the community's, one TOML file each. Every theme ships inside tuiaux. | Open to contributions |
 | [**tuiaux-docs**](https://github.com/satisfies-labs/tuiaux-docs) | The tuiaux documentation website: guides, configuration reference and a live theme gallery. Read it at [satisfies-labs.github.io/tuiaux-docs](https://satisfies-labs.github.io/tuiaux-docs/). | Live |
+| [**homebrew-tap**](https://github.com/satisfies-labs/homebrew-tap) | Homebrew formulae for our tools, updated on every release. | Live |
 
-Get started with tuiaux in [the docs](https://satisfies-labs.github.io/tuiaux-docs/start/installation/): one binary, and it reuses your `gh` / `glab` login.
+Get started with tuiaux, then read [the docs](https://satisfies-labs.github.io/tuiaux-docs/): it reuses your `gh` / `glab` login.
+
+```sh
+brew install satisfies-labs/tap/tuiaux
+```
 
 ## Contributing
 
