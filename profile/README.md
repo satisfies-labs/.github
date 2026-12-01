@@ -4,7 +4,7 @@
 
 ## About
 
-**satisfies-labs** builds open-source developer tools for the terminal, written in strict TypeScript.
+**satisfies labs** builds open-source projects for you, probably.
 We focus on tools that need no setup, respect your existing environment, and stay out of your way.
 
 ## Projects
@@ -26,13 +26,13 @@ brew install satisfies-labs/tap/tuiaux
 
 Contributions are welcome, from bug reports to new features.
 
-1. Read the `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` of the repository you want to contribute to.
+1. Read the `CONTRIBUTING.md` of the repository you want to contribute to.
 2. Look for issues labelled `good first issue` or `help wanted`.
 3. Open an issue to discuss significant changes before submitting a pull request.
 
 ## Security
 
-Please do not report security vulnerabilities through public issues. Follow the instructions in each repository's `SECURITY.md` to report them privately.
+Please do not report security vulnerabilities through public issues. Follow the [security policy](https://github.com/satisfies-labs/tuiaux/blob/main/SECURITY.md) to report them privately.
 
 ## License
 
